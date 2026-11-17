@@ -16,6 +16,7 @@
 #include <mutex>
 #include <semaphore>
 #include <barrier>
+#include <ranges>
 using namespace std;
 
 #define sort_v(v) sort((v).begin(), (v).end())
